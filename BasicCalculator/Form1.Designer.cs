@@ -32,8 +32,7 @@
             this.Num1Text = new System.Windows.Forms.TextBox();
             this.Num2Text = new System.Windows.Forms.TextBox();
             this.OperationCB = new System.Windows.Forms.ComboBox();
-            this.label2 = new System.Windows.Forms.Label();
-            this.TotalText = new System.Windows.Forms.TextBox();
+            this.TotalLabel = new System.Windows.Forms.Label();
             this.CalculateButton = new System.Windows.Forms.Button();
             this.SuspendLayout();
             // 
@@ -74,24 +73,15 @@
             this.OperationCB.Size = new System.Drawing.Size(50, 28);
             this.OperationCB.TabIndex = 3;
             // 
-            // label2
+            // TotalLabel
             // 
-            this.label2.AutoSize = true;
-            this.label2.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label2.Location = new System.Drawing.Point(30, 232);
-            this.label2.Name = "label2";
-            this.label2.Size = new System.Drawing.Size(69, 20);
-            this.label2.TabIndex = 4;
-            this.label2.Text = "TOTAL:";
-            // 
-            // TotalText
-            // 
-            this.TotalText.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.TotalText.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.TotalText.Location = new System.Drawing.Point(34, 255);
-            this.TotalText.Name = "TotalText";
-            this.TotalText.Size = new System.Drawing.Size(196, 26);
-            this.TotalText.TabIndex = 5;
+            this.TotalLabel.AutoSize = true;
+            this.TotalLabel.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.TotalLabel.Location = new System.Drawing.Point(30, 232);
+            this.TotalLabel.Name = "TotalLabel";
+            this.TotalLabel.Size = new System.Drawing.Size(69, 20);
+            this.TotalLabel.TabIndex = 4;
+            this.TotalLabel.Text = "TOTAL:";
             // 
             // CalculateButton
             // 
@@ -99,7 +89,7 @@
             this.CalculateButton.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.CalculateButton.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.CalculateButton.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(243)))), ((int)(((byte)(243)))), ((int)(((byte)(243)))));
-            this.CalculateButton.Location = new System.Drawing.Point(102, 306);
+            this.CalculateButton.Location = new System.Drawing.Point(102, 295);
             this.CalculateButton.Name = "CalculateButton";
             this.CalculateButton.Size = new System.Drawing.Size(128, 46);
             this.CalculateButton.TabIndex = 6;
@@ -113,8 +103,7 @@
             this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(243)))), ((int)(((byte)(243)))), ((int)(((byte)(243)))));
             this.ClientSize = new System.Drawing.Size(279, 392);
             this.Controls.Add(this.CalculateButton);
-            this.Controls.Add(this.TotalText);
-            this.Controls.Add(this.label2);
+            this.Controls.Add(this.TotalLabel);
             this.Controls.Add(this.OperationCB);
             this.Controls.Add(this.Num2Text);
             this.Controls.Add(this.Num1Text);
@@ -132,8 +121,7 @@
         private System.Windows.Forms.TextBox Num1Text;
         private System.Windows.Forms.TextBox Num2Text;
         private System.Windows.Forms.ComboBox OperationCB;
-        private System.Windows.Forms.Label label2;
-        private System.Windows.Forms.TextBox TotalText;
+        private System.Windows.Forms.Label TotalLabel;
         private System.Windows.Forms.Button CalculateButton;
     }
 }
