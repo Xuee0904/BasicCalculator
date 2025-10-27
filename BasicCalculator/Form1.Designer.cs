@@ -68,6 +68,11 @@
             // 
             this.OperationCB.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.OperationCB.FormattingEnabled = true;
+            this.OperationCB.Items.AddRange(new object[] {
+            "+",
+            "-",
+            "*",
+            "/"});
             this.OperationCB.Location = new System.Drawing.Point(114, 107);
             this.OperationCB.Name = "OperationCB";
             this.OperationCB.Size = new System.Drawing.Size(50, 28);
@@ -95,6 +100,7 @@
             this.CalculateButton.TabIndex = 6;
             this.CalculateButton.Text = "CALCULATE";
             this.CalculateButton.UseVisualStyleBackColor = false;
+            this.CalculateButton.Click += new System.EventHandler(this.CalculateButton_Click);
             // 
             // Form1
             // 
