@@ -66,7 +66,7 @@
             // 
             // OperationCB
             // 
-            this.OperationCB.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.OperationCB.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.OperationCB.FormattingEnabled = true;
             this.OperationCB.Location = new System.Drawing.Point(114, 107);
             this.OperationCB.Name = "OperationCB";

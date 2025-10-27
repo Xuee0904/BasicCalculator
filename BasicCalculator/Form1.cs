@@ -15,6 +15,11 @@ namespace BasicCalculator
         public Form1()
         {
             InitializeComponent();
+
+            OperationCB.Items.Add("+");
+            OperationCB.Items.Add("-");
+            OperationCB.Items.Add("*");
+            OperationCB.Items.Add("/");
         }
     }
 }
